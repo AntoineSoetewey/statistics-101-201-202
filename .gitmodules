@@ -1,0 +1,9 @@
+[submodule "statistics-101"]
+	path = statistics-101
+	url = https://github.com/AntoineSoetewey/statistics-101.git
+[submodule "statistics-201"]
+	path = statistics-201
+	url = https://github.com/AntoineSoetewey/statistics-201.git
+[submodule "statistics-202"]
+	path = statistics-202
+	url = https://github.com/AntoineSoetewey/statistics-202.git
