@@ -1,11 +1,11 @@
 # Statistics 101, 201, and 202
 
-[![status](https://jose.theoj.org/papers/7a30e25d236b0b97a5c93aa68460c449/status.svg)](https://jose.theoj.org/papers/7a30e25d236b0b97a5c93aa68460c449)
+[![DOI](https://jose.theoj.org/papers/10.21105/jose.00372/status.svg)](https://doi.org/10.21105/jose.00372)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24737587.svg)](https://doi.org/10.5281/zenodo.24737587)
 
 Three Shiny apps for teaching probability distributions, inferential statistics, and simple linear regression.
 
-This repository gathers the three apps described in the paper [*Statistics 101, 201, and 202: Three Shiny Apps for Teaching Probability Distributions, Inferential Statistics, and Simple Linear Regression*](paper.md), submitted to the [Journal of Open Source Education (JOSE)](https://jose.theoj.org/). Each app is developed in its own repository and included here as a git submodule.
+This repository gathers the three apps described in the paper [*Statistics 101, 201, and 202: Three Shiny Apps for Teaching Probability Distributions, Inferential Statistics, and Simple Linear Regression*](https://doi.org/10.21105/jose.00372), published in the [Journal of Open Source Education (JOSE)](https://jose.theoj.org/). Each app is developed in its own repository and included here as a git submodule.
 
 | App | Topic | Live app | Source code |
 |---|---|---|---|
@@ -18,7 +18,8 @@ The apps run in the browser: no installation, registration, or programming knowl
 ## Repository contents
 
 - `statistics-101/`, `statistics-201/`, `statistics-202/`: the three apps, as git submodules pinned to release `v2.0.0`, the version described in the paper.
-- `paper.md`, `paper.bib`: the JOSE paper and its references.
+- `paper.md`, `paper.bib`: the source of the JOSE paper and its references.
+- `CITATION.cff`: citation metadata for the paper.
 - `.github/workflows/draft-pdf.yml`: builds a draft PDF of the paper on each push.
 
 ## Getting the code
@@ -54,6 +55,14 @@ shiny::runApp("statistics-101")
 shiny::runApp("statistics-201")
 shiny::runApp("statistics-202")
 ```
+
+## Citation
+
+If you use these apps in your teaching or research, please cite the paper:
+
+> Soetewey, A. (2026). Statistics 101, 201, and 202: Three Shiny Apps for Teaching Probability Distributions, Inferential Statistics, and Simple Linear Regression. *Journal of Open Source Education*, 9(106), 372. https://doi.org/10.21105/jose.00372
+
+The `CITATION.cff` file also provides this reference in APA and BibTeX formats through the "Cite this repository" menu on GitHub.
 
 ## Contributing
 
